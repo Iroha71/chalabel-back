@@ -42,6 +42,10 @@ return [
             'driver' => 'session',
             'provider' => 'users',
         ],
+        'api' => [
+            'driver' => 'cognito',
+            'provider' => 'users'
+        ]
     ],
 
     /*

@@ -35,4 +35,9 @@ return [
         ],
     ],
 
+    'cognito' => [
+        'region' => 'ap-northeast-1',
+        'user_pool_id' => env('COGNITO_USER_POOL_ID'),
+        'client_id' => env('COGNITO_CLIENT_ID'),
+    ]
 ];
