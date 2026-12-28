@@ -4,7 +4,6 @@ namespace App\Http\Controllers;
 
 use App\Models\Personality;
 use Illuminate\Http\JsonResponse;
-use Illuminate\Http\Request;
 
 class PersonalityController extends Controller
 {
@@ -12,6 +11,6 @@ class PersonalityController extends Controller
     {
         $personalities = Personality::all();
 
-        return response()->json($personalities, 200);
+        return response()->json(['data' => $personalities], 200);
     }
 }
